@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D UI Motion"
+  short_description: "Build cinematic web interfaces with purposeful motion"
+  default_prompt: "Use $3d-ui-motion to design and implement a responsive product showcase with accessible motion."

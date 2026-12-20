@@ -1,0 +1,10 @@
+[
+  {"prompt":"Add scroll chapters to a camera launch page.","activate":true},
+  {"prompt":"Rotate server logs daily.","activate":false},
+  {"prompt":"Fix motion sickness in a WebGL hero.","activate":true},
+  {"prompt":"Make an invoice parser faster.","activate":false},
+  {"prompt":"Animate save feedback in our React toolbar.","activate":true},
+  {"prompt":"Move the Three.js package to a private registry.","activate":false},
+  {"prompt":"Build a 3D portfolio with keyboard view controls.","activate":true},
+  {"prompt":"Fix the database index on animations.","activate":false}
+]

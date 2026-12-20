@@ -1,0 +1,25 @@
+{
+  "name": "3d-ui-motion",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "scripts": {
+    "test": "python3 tests/activation.py && python3 skills/3d-ui-motion/scripts/validate-skill.py && python3 tests/install.py && node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "axe-core": "4.14.1",
+    "esbuild": "0.28.2",
+    "gsap": "3.15.1",
+    "motion": "15.0.3",
+    "playwright": "1.66.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "skills": "1.11.0",
+    "three": "0.187.0",
+    "typescript": "5.9.3"
+  }
+}
