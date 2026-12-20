@@ -2,7 +2,7 @@
 
 | GitHub field | Suggested value |
 |---|---|
-| Owner and repository | Sar-thak83/3d-ui-motion |
+| Owner and repository | Sar-thak83/3D-UI-Motion |
 | Description | An Agent Skill for accessible 3D web interfaces, scroll storytelling and precise micro-interactions, from CSS to WebGL. |
 | Topics | agent-skills, codex, claude-code, webgl, threejs, react-three-fiber, gsap, motion, glsl, creative-coding, accessibility, animation |
 | Branch | main |

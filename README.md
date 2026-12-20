@@ -25,10 +25,10 @@ From a reviewed checkout on macOS or Linux, use the offline scripts with Python 
 
 Omit `--project` for a user-wide installation. Omit `--agent` to detect a single environment from commands and configuration directories. When ambiguous, specify the agent explicitly.
 
-Once the public tag exists, get that checkout with
+For the v1.0.0 release, get the tagged checkout with
 
 ```sh
-git clone --branch v1.0.0 --depth 1 https://github.com/Sar-thak83/3d-ui-motion.git
+git clone --branch v1.0.0 --depth 1 https://github.com/Sar-thak83/3D-UI-Motion.git
 cd 3d-ui-motion
 ```
 
@@ -50,7 +50,7 @@ Restart the assistant if discovery is delayed. Look for 3d-ui-motion in its skil
 
 ### Skills CLI
 
-[Skills](https://github.com/vercel-labs/skills) 1.11.0 passed discovery and a local Codex copy install from this repository. Use Node 24. The GitHub shorthand below requires publication at the proposed owner and repository. Remote installation has not been tested.
+[Skills](https://github.com/vercel-labs/skills) 1.11.0 passed discovery and a local Codex copy install from this repository. Use Node 24. Use the first command for interactive installation or the second for a global Codex installation.
 
 ```sh
 npx skills add Sar-thak83/3d-ui-motion
